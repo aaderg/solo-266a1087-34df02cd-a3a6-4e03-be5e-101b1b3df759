@@ -1,0 +1,14 @@
+{
+  "name": "gantry-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Durable ETC toll-charge ledger with idempotent resubmission",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
